@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: If you use this software, please cite the paper below.
+title: AMADEUS
+type: software
+authors:
+- family-names: Varela-Vaca
+  given-names: Ángel Jesús
+- family-names: Borrego
+  given-names: Diana
+- family-names: Gómez-López
+  given-names: María Teresa
+- family-names: Gasca
+  given-names: Rafael M.
+- family-names: Márquez
+  given-names: A. German
+repository-code: https://github.com/IDEA-Research-Group/AMADEUS
+license: MIT
+preferred-citation:
+  type: article
+  title: Feature models to boost the vulnerability management process
+  authors:
+  - family-names: Varela-Vaca
+    given-names: Ángel Jesús
+  - family-names: Borrego
+    given-names: Diana
+  - family-names: Gómez-López
+    given-names: María Teresa
+  - family-names: Gasca
+    given-names: Rafael M.
+  - family-names: Márquez
+    given-names: A. German
+  doi: 10.1016/j.jss.2022.111541
+  journal: Journal of Systems and Software
+  volume: 195
+  start: '111541'
+  year: 2023
+  month: 1
