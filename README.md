@@ -7,7 +7,7 @@ AMADEUS-Exploit is a framework solution to enable and help the automatic analysi
 ### Requirements
 The minimum software requirements to run AMADEUS are:
 
-* Python  3
+* Python 3.10 or later
 * Docker to run a Redis instance with the Redisearch module loaded
 * An Internet connection
 
